@@ -1,0 +1,8 @@
+<Server port="-1">
+  <Service name="Catalina">
+    <Connector address="127.0.0.1" port="8080" protocol="HTTP/1.1" throwOnFailure="true" />
+    <Engine name="Catalina" defaultHost="localhost">
+      <Host name="localhost" appBase="webapps" autoDeploy="false" />
+    </Engine>
+  </Service>
+</Server>

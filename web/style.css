@@ -1,0 +1,85 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: #fff;
+    color: #171815;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+}
+main {
+    max-width: 460px;
+    margin: 0 auto;
+    padding: clamp(24px, 7svh, 72px) 22px 20px;
+}
+h1 { margin: 0 0 32px; font-size: 28px; letter-spacing: -.05em; }
+label, legend, h2 { margin: 0; padding: 0; font-size: 16px; font-weight: 650; }
+fieldset { min-width: 0; margin: 22px 0 0; border: 0; padding: 0; }
+.time { display: flex; gap: 12px; }
+.field {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+    margin-top: 9px;
+    padding: 0 16px;
+    border: 1px solid #cfd1cd;
+    border-radius: 12px;
+    color: #61645f;
+}
+.field:focus-within { outline: 2px solid #171815; }
+input {
+    width: 100%;
+    min-width: 0;
+    height: 56px;
+    border: 0;
+    outline: 0;
+    padding: 0;
+    background: transparent;
+    color: #171815;
+    font: 600 23px Arial, sans-serif;
+}
+button {
+    width: 100%;
+    margin: 26px 0 24px;
+    min-height: 58px;
+    border: 0;
+    border-radius: 12px;
+    background: #b2f300;
+    color: #111;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 750;
+    cursor: pointer;
+}
+button:active { filter: brightness(.92); }
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 200px;
+    padding: 22px 16px;
+    border-radius: 18px;
+    background: #f3f4f2;
+    text-align: center;
+    word-break: keep-all;
+}
+p { margin: 0; }
+.pace { margin: 10px 0 14px; color: #52554f; font: bold 21px/1 Arial, sans-serif; }
+.pace strong {
+    color: #111;
+    font-size: clamp(56px, 18vw, 78px);
+    letter-spacing: -.06em;
+    overflow-wrap: anywhere;
+}
+.summary { font-size: 15px; color: #50534d; }
+.summary span { margin-left: 10px; padding-left: 14px; border-left: 1px solid #bfc2bb; }
+.empty, [role="alert"] { margin-top: 14px; font-size: 15px; line-height: 1.5; color: #62665e; }
+[role="alert"] { color: #ac2b1e; }
+@media (max-height: 680px) {
+    main { padding: 18px; }
+    h1 { margin-bottom: 20px; font-size: 25px; }
+    input { height: 46px; }
+    fieldset { margin-top: 14px; }
+    button { min-height: 50px; margin: 18px 0; }
+    .card { min-height: 156px; padding: 14px; }
+    .pace strong { font-size: 56px; }
+}
